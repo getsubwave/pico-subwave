@@ -1,0 +1,11 @@
+# Secrets — never commit
+src/wifi_config.py
+src/subwave_config.py
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Device backups
+backup/
